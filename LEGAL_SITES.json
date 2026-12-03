@@ -3,6 +3,13 @@
   "owner": "ZEROSEOK",
   "products": [
     {
+      "id": "mergespan",
+      "name": "MergeSpan",
+      "sourcePath": "products/mergespan",
+      "publicPath": "/mergespan/",
+      "legacyUrls": []
+    },
+    {
       "id": "grammarlyzer",
       "name": "Grammarlyzer",
       "sourcePath": "products/grammarlyzer",
