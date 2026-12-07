@@ -73,6 +73,8 @@
 
 <p>The app contains an optional helper that can request a written explanation of a mistake from a server-side proxy. This feature is <strong>disabled by default</strong> and is only active if the app is explicitly built with the AI proxy enabled. The mobile app never stores or transmits any third-party AI provider API key. When enabled, the request contains the word ID, Korean form, romanization, English gloss, Korean and English examples, and the local mastery-status label needed to obtain an explanation. It does not contain your name, email, Firebase UID, audio, or full study history, and the response is never authoritative for scoring or grading. We will update this policy and the Google Play Data Safety declaration before distributing a build with this transport enabled.</p>
 
+<p>For the optional AI helper, the proxy sends those vocabulary and practice fields to OpenAI to generate the requested explanation. The Responses request uses <code>store:false</code> to disable API application-state storage for that request. This setting does not disable provider security or abuse-monitoring logs. The provider’s handling is also subject to its service and privacy terms. Clearing app data or uninstalling may remove your local learning progress. Android cloud backup and device-to-device transfer are disabled for that data.</p>
+
 <h2>How We Use Data</h2>
 
 <ul>
