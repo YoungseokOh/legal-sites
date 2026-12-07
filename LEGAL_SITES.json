@@ -180,6 +180,48 @@
       "registeredPolicyUrls": [
         "https://youngseokoh.github.io/legal-sites/cueleaf/"
       ]
+    },
+    {
+      "id": "amanecer",
+      "name": "Amanecer",
+      "sourcePath": "products/amanecer",
+      "publicPath": "/amanecer/"
+    },
+    {
+      "id": "caderno",
+      "name": "Caderno",
+      "sourcePath": "products/caderno",
+      "publicPath": "/caderno/"
+    },
+    {
+      "id": "hanikki",
+      "name": "ハニッキ",
+      "sourcePath": "products/hanikki",
+      "publicPath": "/hanikki/"
+    },
+    {
+      "id": "nhatky",
+      "name": "Nhật Ký",
+      "sourcePath": "products/nhatky",
+      "publicPath": "/nhatky/"
+    },
+    {
+      "id": "tagebuch",
+      "name": "Tagebuch",
+      "sourcePath": "products/tagebuch",
+      "publicPath": "/tagebuch/"
+    },
+    {
+      "id": "tensaku",
+      "name": "Tensaku",
+      "sourcePath": "products/tensaku",
+      "publicPath": "/tensaku/"
+    },
+    {
+      "id": "writetopik",
+      "name": "WriteTOPIK",
+      "sourcePath": "products/writetopik",
+      "publicPath": "/writetopik/"
     }
   ]
 }
