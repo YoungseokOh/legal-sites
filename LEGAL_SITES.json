@@ -222,6 +222,15 @@
       "name": "WriteTOPIK",
       "sourcePath": "products/writetopik",
       "publicPath": "/writetopik/"
+    },
+    {
+      "id": "routinerun",
+      "name": "RoutineRun",
+      "sourcePath": "products/routinerun",
+      "publicPath": "/routinerun/",
+      "registeredPolicyUrls": [
+        "https://youngseokoh.github.io/legal-sites/routinerun/"
+      ]
     }
   ]
 }
