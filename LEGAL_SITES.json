@@ -15,9 +15,7 @@
       "sourcePath": "products/grammarlyzer",
       "publicPath": "/grammarlyzer/",
       "legacyRepository": "YoungseokOh/grammarlyzer-privacy",
-      "legacyUrls": [
-        "https://youngseokoh.github.io/grammarlyzer-privacy/"
-      ]
+      "legacyUrls": ["https://youngseokoh.github.io/grammarlyzer-privacy/"]
     },
     {
       "id": "heisei",
@@ -25,9 +23,7 @@
       "sourcePath": "products/heisei",
       "publicPath": "/heisei/",
       "legacyRepository": "YoungseokOh/heisei-legal",
-      "legacyUrls": [
-        "https://youngseokoh.github.io/heisei-legal/"
-      ]
+      "legacyUrls": ["https://youngseokoh.github.io/heisei-legal/"]
     },
     {
       "id": "malgil",
@@ -35,9 +31,7 @@
       "sourcePath": "products/malgil",
       "publicPath": "/malgil/",
       "legacyRepository": "YoungseokOh/malgil-privacy",
-      "legacyUrls": [
-        "https://youngseokoh.github.io/malgil-privacy/"
-      ]
+      "legacyUrls": ["https://youngseokoh.github.io/malgil-privacy/"]
     },
     {
       "id": "road-atlas",
@@ -45,9 +39,7 @@
       "sourcePath": "products/road-atlas",
       "publicPath": "/road-atlas/",
       "legacyRepository": "YoungseokOh/road-atlas-privacy",
-      "legacyUrls": [
-        "https://youngseokoh.github.io/road-atlas-privacy/"
-      ]
+      "legacyUrls": ["https://youngseokoh.github.io/road-atlas-privacy/"]
     },
     {
       "id": "rail-atlas",
@@ -55,9 +47,7 @@
       "sourcePath": "products/rail-atlas",
       "publicPath": "/rail-atlas/",
       "legacyRepository": "YoungseokOh/rail-atlas-privacy",
-      "legacyUrls": [
-        "https://youngseokoh.github.io/rail-atlas-privacy/"
-      ]
+      "legacyUrls": ["https://youngseokoh.github.io/rail-atlas-privacy/"]
     },
     {
       "id": "vloglet",
@@ -65,9 +55,7 @@
       "sourcePath": "products/vloglet",
       "publicPath": "/vloglet/",
       "legacyRepository": "YoungseokOh/vloglet-legal",
-      "legacyUrls": [
-        "https://youngseokoh.github.io/vloglet-legal/"
-      ]
+      "legacyUrls": ["https://youngseokoh.github.io/vloglet-legal/"]
     },
     {
       "id": "sail-atlas",
@@ -176,68 +164,14 @@
       "publicPath": "/rechrona/",
       "registeredPolicyUrls": []
     },
-    {
-      "id": "pagequote",
-      "name": "PageQuote",
-      "sourcePath": "products/pagequote",
-      "publicPath": "/pagequote/",
-      "registeredPolicyUrls": []
-    },
-    {
-      "id": "stopsnap",
-      "name": "StopSnap",
-      "sourcePath": "products/stopsnap",
-      "publicPath": "/stopsnap/",
-      "registeredPolicyUrls": []
-    },
-    {
-      "id": "mileloglite",
-      "name": "MileLogLite",
-      "sourcePath": "products/mileloglite",
-      "publicPath": "/mileloglite/",
-      "registeredPolicyUrls": []
-    },
-    {
-      "id": "colorarchive",
-      "name": "ColorArchive",
-      "sourcePath": "products/colorarchive",
-      "publicPath": "/colorarchive/",
-      "registeredPolicyUrls": []
-    },
-    {
-      "id": "stocklabelsolo",
-      "name": "StockLabel Solo",
-      "sourcePath": "products/stocklabelsolo",
-      "publicPath": "/stocklabelsolo/",
-      "registeredPolicyUrls": []
-    },
-    {
-      "id": "pulse16",
-      "name": "PULSE-16",
-      "sourcePath": "products/pulse16",
-      "publicPath": "/pulse16/",
-      "registeredPolicyUrls": [
-        "https://youngseokoh.github.io/legal-sites/pulse16/"
-      ]
-    },
-    {
-      "id": "roll15",
-      "name": "ROLL15",
-      "sourcePath": "products/roll15",
-      "publicPath": "/roll15/",
-      "registeredPolicyUrls": [
-        "https://youngseokoh.github.io/legal-sites/roll15/"
-      ]
-    },
-    {
-      "id": "daytone",
-      "name": "DayTone",
-      "sourcePath": "products/daytone",
-      "publicPath": "/daytone/",
-      "registeredPolicyUrls": [
-        "https://youngseokoh.github.io/legal-sites/daytone/"
-      ]
-    },
+    {"id": "pagequote", "name": "PageQuote", "sourcePath": "products/pagequote", "publicPath": "/pagequote/", "registeredPolicyUrls": []},
+    {"id": "stopsnap", "name": "StopSnap", "sourcePath": "products/stopsnap", "publicPath": "/stopsnap/", "registeredPolicyUrls": []},
+    {"id": "mileloglite", "name": "MileLogLite", "sourcePath": "products/mileloglite", "publicPath": "/mileloglite/", "registeredPolicyUrls": []},
+    {"id": "colorarchive", "name": "ColorArchive", "sourcePath": "products/colorarchive", "publicPath": "/colorarchive/", "registeredPolicyUrls": []},
+    {"id": "stocklabelsolo", "name": "StockLabel Solo", "sourcePath": "products/stocklabelsolo", "publicPath": "/stocklabelsolo/", "registeredPolicyUrls": []},
+    {"id": "pulse16","name": "PULSE-16","sourcePath": "products/pulse16","publicPath": "/pulse16/","registeredPolicyUrls": ["https://youngseokoh.github.io/legal-sites/pulse16/"]},
+    {"id": "roll15","name": "ROLL15","sourcePath": "products/roll15","publicPath": "/roll15/","registeredPolicyUrls": ["https://youngseokoh.github.io/legal-sites/roll15/"]},
+    {"id": "daytone", "name": "DayTone", "sourcePath": "products/daytone", "publicPath": "/daytone/", "registeredPolicyUrls": ["https://youngseokoh.github.io/legal-sites/daytone/"]},
     {
       "id": "cueleaf",
       "name": "CueLeaf",
