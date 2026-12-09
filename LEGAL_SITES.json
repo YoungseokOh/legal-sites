@@ -231,6 +231,15 @@
       "registeredPolicyUrls": [
         "https://youngseokoh.github.io/legal-sites/routinerun/"
       ]
+    },
+    {
+      "id": "hourwise",
+      "name": "Hourwise",
+      "sourcePath": "products/hourwise",
+      "publicPath": "/hourwise/",
+      "registeredPolicyUrls": [
+        "https://youngseokoh.github.io/legal-sites/hourwise/"
+      ]
     }
   ]
 }
