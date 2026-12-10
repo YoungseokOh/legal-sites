@@ -249,6 +249,15 @@
       "registeredPolicyUrls": [
         "https://youngseokoh.github.io/legal-sites/hushwell/"
       ]
+    },
+    {
+      "id": "zerostonz-data-reader",
+      "name": "ZEROSTONZ Data Reader",
+      "sourcePath": "products/zerostonz-data-reader",
+      "publicPath": "/zerostonz-data-reader/",
+      "registeredPolicyUrls": [
+        "https://youngseokoh.github.io/legal-sites/zerostonz-data-reader/"
+      ]
     }
   ]
 }
