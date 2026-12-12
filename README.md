@@ -14,12 +14,12 @@ Each product owns its source in `products/<product-id>/`. The GitHub Pages workf
 | ROAD ATLAS | `/road-atlas/` | `road-atlas-privacy` |
 | RAIL ATLAS | `/rail-atlas/` | `rail-atlas-privacy` |
 | SAIL ATLAS | `/sail-atlas/` | Play currently uses the recorded Gist URL |
-| FOCUS ATLAS | `/focus-atlas/` | Play currently uses the recorded Google Sites URL |
+| FOCUS ATLAS | `/focus-atlas/` | Play currently uses the recorded Gist URL |
 | Vloglet | `/vloglet/` | `vloglet-legal` |
 | fromo — Photo Ready | `/fromo/` | — |
 | Hangulario | `/hangulario/` | — |
-| Onjongil | `/onjongil/` | Google Sites URLs pending Play Console replacement |
-| EscribIA | `/escribia/` | Google Sites URL pending Play Console replacement |
+| Onjongil | `/onjongil/` | Play uses this canonical path |
+| EscribIA | `/escribia/` | Play uses this canonical path |
 | ClipFit | `/clipfit/` | — |
 | DyeCue | `/dyecue/` | — |
 | Omit: Photo Redaction | `/omit/` | — |

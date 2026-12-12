@@ -23,7 +23,8 @@
       "sourcePath": "products/heisei",
       "publicPath": "/heisei/",
       "legacyRepository": "YoungseokOh/heisei-legal",
-      "legacyUrls": ["https://youngseokoh.github.io/heisei-legal/"]
+      "legacyUrls": ["https://youngseokoh.github.io/heisei-legal/"],
+      "registeredPolicyUrls": ["https://youngseokoh.github.io/heisei-legal/privacy-policy.html"]
     },
     {
       "id": "malgil",
@@ -39,7 +40,8 @@
       "sourcePath": "products/road-atlas",
       "publicPath": "/road-atlas/",
       "legacyRepository": "YoungseokOh/road-atlas-privacy",
-      "legacyUrls": ["https://youngseokoh.github.io/road-atlas-privacy/"]
+      "legacyUrls": ["https://youngseokoh.github.io/road-atlas-privacy/"],
+      "registeredPolicyUrls": ["https://gist.github.com/YoungseokOh/f5d75ce0378eabfe685eb574adaf8674"]
     },
     {
       "id": "rail-atlas",
@@ -47,7 +49,8 @@
       "sourcePath": "products/rail-atlas",
       "publicPath": "/rail-atlas/",
       "legacyRepository": "YoungseokOh/rail-atlas-privacy",
-      "legacyUrls": ["https://youngseokoh.github.io/rail-atlas-privacy/"]
+      "legacyUrls": ["https://youngseokoh.github.io/rail-atlas-privacy/"],
+      "registeredPolicyUrls": ["https://gist.github.com/YoungseokOh/520de0bc89c88e981fcf0725f012eb97"]
     },
     {
       "id": "vloglet",
@@ -72,7 +75,7 @@
       "sourcePath": "products/focus-atlas",
       "publicPath": "/focus-atlas/",
       "registeredPolicyUrls": [
-        "https://sites.google.com/view/focus-atlas-app/"
+        "https://gist.github.com/YoungseokOh/523549657612c17ac8d15fb1c7f1d220"
       ]
     },
     {
@@ -95,9 +98,7 @@
       "sourcePath": "products/onjongil",
       "publicPath": "/onjongil/",
       "registeredPolicyUrls": [
-        "https://sites.google.com/view/onjongil-privacy",
-        "https://sites.google.com/view/onjongil-terms",
-        "https://sites.google.com/view/onjongil-account-deletion"
+        "https://youngseokoh.github.io/legal-sites/onjongil/"
       ]
     },
     {
@@ -106,7 +107,7 @@
       "sourcePath": "products/escribia",
       "publicPath": "/escribia/",
       "registeredPolicyUrls": [
-        "https://sites.google.com/view/escribia-app/"
+        "https://youngseokoh.github.io/legal-sites/escribia/"
       ]
     },
     {
