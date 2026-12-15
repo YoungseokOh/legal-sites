@@ -252,6 +252,15 @@
       ]
     },
     {
+      "id": "roundlilt",
+      "name": "Roundlilt",
+      "sourcePath": "products/roundlilt",
+      "publicPath": "/roundlilt/",
+      "registeredPolicyUrls": [
+        "https://youngseokoh.github.io/legal-sites/roundlilt/"
+      ]
+    },
+    {
       "id": "zerostonz-data-reader",
       "name": "ZEROSTONZ Data Reader",
       "sourcePath": "products/zerostonz-data-reader",
