@@ -26,7 +26,7 @@
   <main>
     <div class="mark">fromo</div>
     <h1>Privacy Policy / 개인정보처리방침</h1>
-    <p class="updated"><strong>Effective date / 시행일:</strong> 2026-11-07</p>
+    <p class="updated"><strong>Effective date / 시행일:</strong> 2026-12-18</p>
 
     <h2>English</h2>
     <p>fromo — Photo Ready (“fromo”, “the app”) is an Android tool for preparing a document photo. This policy explains the information the app accesses, where it is processed, and the choices you have.</p>
@@ -35,6 +35,7 @@
     <ul>
       <li>fromo processes your photo <strong>on your device</strong>. It does not upload your photo, mask, project, or export to a fromo server.</li>
       <li>No account, advertising SDK, cloud backup, or human review is used.</li>
+      <li>An optional one-time <strong>fromo Pro</strong> purchase is processed by Google Play. fromo stores only an on-device unlock flag and no payment details, receipts, prices, or account data.</li>
       <li>fromo does not decide or guarantee whether an authority will accept a photo.</li>
     </ul>
 
@@ -53,14 +54,17 @@
     <p><strong>Camera.</strong> fromo asks for camera access only after you choose to take a new photo. You can use the Android system photo picker instead; fromo does not request broad access to your photo library.</p>
     <p><strong>Local project storage.</strong> The original photo, normalized copy, mask, previews, and exports stay in app-private storage. Android backup and device-transfer backup are disabled for this storage.</p>
     <p><strong>Saving and sharing.</strong> A file remains private to fromo until you choose <em>Save to device</em> or <em>Share</em>. Saving creates a copy in <code>Pictures/fromo</code>; your gallery app, backup provider, and device settings may then handle that copy under their own policies. Sharing sends the selected file to the Android app or service you choose, whose policy then applies.</p>
+    <p><strong>Purchases.</strong> fromo Pro is a one-time in-app purchase handled by Google Play. The app declares the Google Play Billing permission (<code>com.android.vending.BILLING</code>). Google Play processes the payment and provides the localized price for display; fromo does not store or transmit your payment details, receipts, prices, or account data. The app stores only an on-device unlock flag (<code>pro_unlocked_v1</code>). You can use <em>Restore purchases</em> on the Pro page to recover a previous purchase on a new device.</p>
 
     <h3>Deletion</h3>
     <p>In <em>My photos</em>, you can delete a project. This deletes fromo’s original, mask, previews, and exports for that project. Copies you previously saved to your device remain in your gallery until you delete them there. Uninstalling fromo removes its app-private data.</p>
 
     <h3>Data we do not collect</h3>
     <p>fromo does not collect or transmit your photos, biometric information, project contents, contacts, precise location, microphone audio, or advertising identifiers.</p>
-    <h3>Optional usage analytics</h3>
-    <p>Where offered in settings, usage analytics is optional and off by default. If you enable it, Google Analytics for Firebase receives app interactions and task outcomes, app and device information, an app-instance identifier, and approximate location derived from IP. We use it to improve the app. Events exclude photos, project contents, names, paths, and raw error messages. You can turn it off in settings.</p>
+    <p>fromo does not store or transmit payment details, receipts, prices, or account data. Google Play handles the fromo Pro purchase.</p>
+    <h3>Usage analytics</h3>
+    <p>In Android release builds, Google Analytics for Firebase receives basic feature counts by default: fixed app actions and task results (for example, size selected, photo imported, background applied, save, print and share outcomes, export outcomes, batch outcome, paywall views with a fixed source value, and purchase events such as started, completed, restored, cancelled, or failed), basic app and device information, and a coarse region that may be derived from network requests. We use these counts to improve the app. Events exclude photos, project contents, file names and paths, EXIF, OCR text, precise location, raw error messages, prices, product titles, receipts, account data, and payment data.</p>
+    <p>Basic counts keep analytics storage disabled. If an earlier version’s explicit opt-in exists and no newer choice overrides it, app-instance measurement for return visits continues until you turn statistics off; turning statistics back on resumes basic counts only. An earlier opt-out is retained. Advertising storage, advertising user data, and ad personalization are always disabled, and advertising identifiers are not collected. You can turn statistics off in Settings at any time.</p>
 
     <h3>Children</h3>
     <p>fromo is not directed to children under 13 and does not knowingly collect personal information from children.</p>
@@ -75,6 +79,7 @@
     <ul>
       <li>fromo는 사진을 <strong>기기 안에서</strong> 처리합니다. 사진·마스크·프로젝트·내보내기 파일을 fromo 서버로 업로드하지 않습니다.</li>
       <li>계정, 광고 SDK, 클라우드 백업, 사람 심사를 사용하지 않습니다.</li>
+      <li>선택형 1회 구매인 <strong>fromo Pro</strong> 결제는 Google Play에서 처리합니다. fromo는 기기 안에 잠금 해제 여부만 저장하며 결제 정보, 영수증, 가격, 계정 데이터를 저장하지 않습니다.</li>
       <li>fromo는 제출처의 사진 승인 여부를 판단하거나 보장하지 않습니다.</li>
     </ul>
 
@@ -93,14 +98,17 @@
     <p><strong>카메라.</strong> 새 사진 촬영을 선택한 뒤에만 카메라 권한을 요청합니다. Android 시스템 사진 선택기를 사용할 수 있으며, 전체 사진 라이브러리 접근 권한을 요청하지 않습니다.</p>
     <p><strong>로컬 프로젝트 저장소.</strong> 원본 사진, 정규화 사본, 마스크, 미리보기, 내보내기 파일은 앱 전용 저장소에 보관됩니다. 이 저장소는 Android 백업 및 기기 이전 백업에서 제외합니다.</p>
     <p><strong>저장과 공유.</strong> <em>기기에 저장</em> 또는 <em>공유</em>를 선택하기 전까지 파일은 fromo 안에만 보관됩니다. 저장하면 <code>Pictures/fromo</code>에 사본이 만들어지며, 이후 갤러리 앱·백업 제공업체·기기 설정이 자체 방침에 따라 해당 사본을 처리할 수 있습니다. 공유하면 사용자가 고른 Android 앱 또는 서비스로 파일이 전달되며 해당 대상의 방침이 적용됩니다.</p>
+    <p><strong>구매.</strong> fromo Pro는 Google Play에서 처리하는 1회 인앱 구매입니다. 앱은 Google Play 결제 권한(<code>com.android.vending.BILLING</code>)을 선언합니다. Google Play가 결제를 처리하고 표시용 현지 가격을 제공하며, fromo는 결제 정보·영수증·가격·계정 데이터를 저장하거나 전송하지 않습니다. 앱은 기기 안에 잠금 해제 여부(<code>pro_unlocked_v1</code>)만 저장합니다. 새 기기에서는 Pro 화면의 <em>구매 복원</em>으로 이전 구매를 복원할 수 있습니다.</p>
 
     <h3>삭제</h3>
     <p><em>내 사진</em>에서 프로젝트를 삭제할 수 있습니다. 삭제하면 해당 프로젝트의 원본, 마스크, 미리보기, 내보내기 파일이 fromo의 저장소에서 삭제됩니다. 이미 기기에 저장한 사본은 갤러리에서 별도로 삭제해야 합니다. fromo를 삭제하면 앱 전용 데이터가 제거됩니다.</p>
 
     <h3>수집하지 않는 정보</h3>
     <p>fromo는 사진, 생체 정보, 프로젝트 내용, 연락처, 정확한 위치, 마이크 오디오, 광고 식별자를 수집하거나 전송하지 않습니다.</p>
-    <h3>선택형 사용 분석</h3>
-    <p>설정에서 사용 분석을 제공하는 경우 기본값은 꺼짐입니다. 사용자가 켜면 앱 개선을 위해 앱 상호작용과 작업 결과, 앱·기기 정보, 앱 인스턴스 식별자 및 IP에서 파생된 대략적인 위치가 Google Analytics for Firebase로 전송됩니다. 사진, 프로젝트 내용, 이름, 경로, 원본 오류는 포함하지 않습니다. 설정에서 다시 끌 수 있습니다.</p>
+    <p>fromo는 결제 정보, 영수증, 가격, 계정 데이터를 저장하거나 전송하지 않습니다. fromo Pro 구매는 Google Play가 처리합니다.</p>
+    <h3>사용 통계</h3>
+    <p>Android 릴리스 빌드에서는 Google Analytics for Firebase로 기본 기능 사용 횟수를 기본 수집합니다. 정해진 앱 동작과 작업 결과(예: 규격 선택, 사진 가져오기, 배경 적용, 저장·인쇄·공유 결과, 내보내기 결과, 일괄 변환 결과, 고정된 출처 값이 포함된 Pro 화면 조회, 시작·완료·복원·취소·실패 같은 구매 이벤트), 기본 앱·기기 정보, 네트워크 요청에서 파생될 수 있는 대략적 지역을 포함합니다. 이는 앱 개선에 사용합니다. 사진, 프로젝트 내용, 파일 이름·경로, EXIF, OCR 텍스트, 정확한 위치, 원본 오류 메시지, 가격, 상품명, 영수증, 계정 데이터, 결제 데이터는 보내지 않습니다.</p>
+    <p>기본 통계는 분석 식별자 저장을 거부합니다. 이전 버전에서 직접 사용 분석을 켰고 이후 선택이 없다면 통계를 끌 때까지 앱 인스턴스 식별자로 재방문을 측정하며, 이후 다시 켜면 기본 통계만 시작합니다. 이전에 꺼 둔 선택은 유지됩니다. 광고 저장, 광고 사용자 데이터, 광고 개인화는 항상 거부되며 광고 식별자는 수집하지 않습니다. 설정에서 언제든 통계를 끌 수 있습니다.</p>
 
     <h3>아동</h3>
     <p>fromo는 만 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 고의로 수집하지 않습니다.</p>
