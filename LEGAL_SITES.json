@@ -3,6 +3,33 @@
   "owner": "ZEROSEOK",
   "products": [
     {
+      "id": "tintwrit",
+      "name": "Tintwrit",
+      "sourcePath": "products/tintwrit",
+      "publicPath": "/tintwrit/",
+      "registeredPolicyUrls": [
+        "https://youngseokoh.github.io/legal-sites/tintwrit/"
+      ]
+    },
+    {
+      "id": "spanwisp",
+      "name": "Spanwisp",
+      "sourcePath": "products/spanwisp",
+      "publicPath": "/spanwisp/",
+      "registeredPolicyUrls": [
+        "https://youngseokoh.github.io/legal-sites/spanwisp/"
+      ]
+    },
+    {
+      "id": "plumbreed",
+      "name": "Plumbreed",
+      "sourcePath": "products/plumbreed",
+      "publicPath": "/plumbreed/",
+      "registeredPolicyUrls": [
+        "https://youngseokoh.github.io/legal-sites/plumbreed/"
+      ]
+    },
+    {
       "id": "mergespan",
       "name": "MergeSpan",
       "sourcePath": "products/mergespan",
