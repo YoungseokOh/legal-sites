@@ -349,6 +349,33 @@
       "registeredPolicyUrls": [
         "https://youngseokoh.github.io/legal-sites/rotalune/"
       ]
+    },
+    {
+      "id": "keystride",
+      "name": "Keystride",
+      "sourcePath": "products/keystride",
+      "publicPath": "/keystride/",
+      "registeredPolicyUrls": [
+        "https://youngseokoh.github.io/legal-sites/keystride/"
+      ]
+    },
+    {
+      "id": "overtally",
+      "name": "Overtally",
+      "sourcePath": "products/overtally",
+      "publicPath": "/overtally/",
+      "registeredPolicyUrls": [
+        "https://youngseokoh.github.io/legal-sites/overtally/"
+      ]
+    },
+    {
+      "id": "cardnook",
+      "name": "Cardnook",
+      "sourcePath": "products/cardnook",
+      "publicPath": "/cardnook/",
+      "registeredPolicyUrls": [
+        "https://youngseokoh.github.io/legal-sites/cardnook/"
+      ]
     }
   ]
 }

@@ -33,6 +33,9 @@ Each product owns its source in `products/<product-id>/`. The GitHub Pages workf
 | Dayvane | `/dayvane/` | — |
 | Cartwren | `/cartwren/` | — |
 | Rotalune | `/rotalune/` | — |
+| Keystride | `/keystride/` | — |
+| Overtally | `/overtally/` | — |
+| Cardnook | `/cardnook/` | — |
 
 The six legacy GitHub Pages repositories remain compatibility hosts. They contain
 generated, full-content mirrors so URLs already recorded in Google Play work even
