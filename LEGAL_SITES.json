@@ -322,6 +322,33 @@
       "registeredPolicyUrls": [
         "https://youngseokoh.github.io/legal-sites/zerostonz-data-reader/"
       ]
+    },
+    {
+      "id": "dayvane",
+      "name": "Dayvane",
+      "sourcePath": "products/dayvane",
+      "publicPath": "/dayvane/",
+      "registeredPolicyUrls": [
+        "https://youngseokoh.github.io/legal-sites/dayvane/"
+      ]
+    },
+    {
+      "id": "cartwren",
+      "name": "Cartwren",
+      "sourcePath": "products/cartwren",
+      "publicPath": "/cartwren/",
+      "registeredPolicyUrls": [
+        "https://youngseokoh.github.io/legal-sites/cartwren/"
+      ]
+    },
+    {
+      "id": "rotalune",
+      "name": "Rotalune",
+      "sourcePath": "products/rotalune",
+      "publicPath": "/rotalune/",
+      "registeredPolicyUrls": [
+        "https://youngseokoh.github.io/legal-sites/rotalune/"
+      ]
     }
   ]
 }
