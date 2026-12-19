@@ -37,6 +37,9 @@ Each product owns its source in `products/<product-id>/`. The GitHub Pages workf
 | Overtally | `/overtally/` | — |
 | Cardnook | `/cardnook/` | — |
 | Glowtype (빛글) | `/ledboard/` | — |
+| Folioclef | `/folioclef/` | — |
+| Ditamber | `/ditamber/` | — |
+| Azifern | `/azifern/` | — |
 
 The six legacy GitHub Pages repositories remain compatibility hosts. They contain
 generated, full-content mirrors so URLs already recorded in Google Play work even

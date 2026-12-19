@@ -385,6 +385,33 @@
       "registeredPolicyUrls": [
         "https://youngseokoh.github.io/legal-sites/ledboard/"
       ]
+    },
+    {
+      "id": "folioclef",
+      "name": "Folioclef",
+      "sourcePath": "products/folioclef",
+      "publicPath": "/folioclef/",
+      "registeredPolicyUrls": [
+        "https://youngseokoh.github.io/legal-sites/folioclef/"
+      ]
+    },
+    {
+      "id": "ditamber",
+      "name": "Ditamber",
+      "sourcePath": "products/ditamber",
+      "publicPath": "/ditamber/",
+      "registeredPolicyUrls": [
+        "https://youngseokoh.github.io/legal-sites/ditamber/"
+      ]
+    },
+    {
+      "id": "azifern",
+      "name": "Azifern",
+      "sourcePath": "products/azifern",
+      "publicPath": "/azifern/",
+      "registeredPolicyUrls": [
+        "https://youngseokoh.github.io/legal-sites/azifern/"
+      ]
     }
   ]
 }
