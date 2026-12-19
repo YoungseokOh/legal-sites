@@ -376,6 +376,15 @@
       "registeredPolicyUrls": [
         "https://youngseokoh.github.io/legal-sites/cardnook/"
       ]
+    },
+    {
+      "id": "ledboard",
+      "name": "Glowtype (빛글)",
+      "sourcePath": "products/ledboard",
+      "publicPath": "/ledboard/",
+      "registeredPolicyUrls": [
+        "https://youngseokoh.github.io/legal-sites/ledboard/"
+      ]
     }
   ]
 }
