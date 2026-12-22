@@ -40,6 +40,7 @@ Each product owns its source in `products/<product-id>/`. The GitHub Pages workf
 | Folioclef | `/folioclef/` | — |
 | Ditamber | `/ditamber/` | — |
 | Azifern | `/azifern/` | — |
+| Turnora | `/turnora/` | Play uses this canonical path |
 
 The six legacy GitHub Pages repositories remain compatibility hosts. They contain
 generated, full-content mirrors so URLs already recorded in Google Play work even

@@ -412,6 +412,15 @@
       "registeredPolicyUrls": [
         "https://youngseokoh.github.io/legal-sites/azifern/"
       ]
+    },
+    {
+      "id": "turnora",
+      "name": "Turnora",
+      "sourcePath": "products/turnora",
+      "publicPath": "/turnora/",
+      "registeredPolicyUrls": [
+        "https://youngseokoh.github.io/legal-sites/turnora/"
+      ]
     }
   ]
 }
