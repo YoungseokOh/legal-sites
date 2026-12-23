@@ -421,6 +421,15 @@
       "registeredPolicyUrls": [
         "https://youngseokoh.github.io/legal-sites/turnora/"
       ]
+    },
+    {
+      "id": "chordloft",
+      "name": "Chordloft",
+      "sourcePath": "products/chordloft",
+      "publicPath": "/chordloft/",
+      "registeredPolicyUrls": [
+        "https://youngseokoh.github.io/legal-sites/chordloft/"
+      ]
     }
   ]
 }
