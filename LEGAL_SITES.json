@@ -430,6 +430,24 @@
       "registeredPolicyUrls": [
         "https://youngseokoh.github.io/legal-sites/chordloft/"
       ]
+    },
+    {
+      "id": "sunchime",
+      "name": "Sunchime",
+      "sourcePath": "products/sunchime",
+      "publicPath": "/sunchime/",
+      "registeredPolicyUrls": [
+        "https://youngseokoh.github.io/legal-sites/sunchime/"
+      ]
+    },
+    {
+      "id": "vowelark",
+      "name": "Vowelark",
+      "sourcePath": "products/vowelark",
+      "publicPath": "/vowelark/",
+      "registeredPolicyUrls": [
+        "https://youngseokoh.github.io/legal-sites/vowelark/"
+      ]
     }
   ]
 }

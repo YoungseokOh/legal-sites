@@ -42,6 +42,8 @@ Each product owns its source in `products/<product-id>/`. The GitHub Pages workf
 | Azifern | `/azifern/` | — |
 | Turnora | `/turnora/` | Play uses this canonical path |
 | Chordloft | `/chordloft/` | Play uses this canonical path |
+| Sunchime | `/sunchime/` | Play uses this canonical path |
+| Vowelark | `/vowelark/` | Play uses this canonical path |
 
 The six legacy GitHub Pages repositories remain compatibility hosts. They contain
 generated, full-content mirrors so URLs already recorded in Google Play work even
