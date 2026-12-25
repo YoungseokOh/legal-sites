@@ -448,6 +448,18 @@
       "registeredPolicyUrls": [
         "https://youngseokoh.github.io/legal-sites/vowelark/"
       ]
+    },
+    {
+      "id": "plumier",
+      "name": "Plumier",
+      "sourcePath": "products/plumier",
+      "publicPath": "/plumier/"
+    },
+    {
+      "id": "kotoba",
+      "name": "Kotoba",
+      "sourcePath": "products/kotoba",
+      "publicPath": "/kotoba/"
     }
   ]
 }

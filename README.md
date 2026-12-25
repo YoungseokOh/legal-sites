@@ -44,6 +44,8 @@ Each product owns its source in `products/<product-id>/`. The GitHub Pages workf
 | Chordloft | `/chordloft/` | Play uses this canonical path |
 | Sunchime | `/sunchime/` | Play uses this canonical path |
 | Vowelark | `/vowelark/` | Play uses this canonical path |
+| Plumier | `/plumier/` | Account deletion page; the policy stays on Google Sites |
+| Kotoba | `/kotoba/` | Account deletion page; the policy stays on Google Sites |
 
 The six legacy GitHub Pages repositories remain compatibility hosts. They contain
 generated, full-content mirrors so URLs already recorded in Google Play work even
