@@ -26,7 +26,7 @@
   <main>
     <div class="mark">fromo</div>
     <h1>Privacy Policy / 개인정보처리방침</h1>
-    <p class="updated"><strong>Effective date / 시행일:</strong> 2026-12-18</p>
+    <p class="updated"><strong>Effective date / 시행일:</strong> 2026-12-31</p>
 
     <h2>English</h2>
     <p>fromo — Photo Ready (“fromo”, “the app”) is an Android tool for preparing a document photo. This policy explains the information the app accesses, where it is processed, and the choices you have.</p>
@@ -63,8 +63,13 @@
     <p>fromo does not collect or transmit your photos, biometric information, project contents, contacts, precise location, microphone audio, or advertising identifiers.</p>
     <p>fromo does not store or transmit payment details, receipts, prices, or account data. Google Play handles the fromo Pro purchase.</p>
     <h3>Usage analytics</h3>
-    <p>In Android release builds, Google Analytics for Firebase receives basic feature counts by default: fixed app actions and task results (for example, size selected, photo imported, background applied, save, print and share outcomes, export outcomes, batch outcome, paywall views with a fixed source value, and purchase events such as started, completed, restored, cancelled, or failed), basic app and device information, and a coarse region that may be derived from network requests. We use these counts to improve the app. Events exclude photos, project contents, file names and paths, EXIF, OCR text, precise location, raw error messages, prices, product titles, receipts, account data, and payment data.</p>
-    <p>Basic counts keep analytics storage disabled. If an earlier version’s explicit opt-in exists and no newer choice overrides it, app-instance measurement for return visits continues until you turn statistics off; turning statistics back on resumes basic counts only. An earlier opt-out is retained. Advertising storage, advertising user data, and ad personalization are always disabled, and advertising identifiers are not collected. You can turn statistics off in Settings at any time.</p>
+    <p>From version 1.2.2, Google Analytics for Firebase measures feature use and results to help us improve the app. Where prior permission is required (including the European Economic Area, the United Kingdom and Switzerland), or where the app cannot confirm the region, statistics stay off until you turn them on in Settings. Elsewhere they are on by default. You can change this in Settings at any time. An earlier refusal is kept.</p>
+    <p>When statistics are on, Google receives fixed app actions and results (such as size selected, photo imported, save, print, share and export results, Pro page views, and whether a purchase was started, completed, restored, cancelled or failed), app opens and sessions, app and device information, a random app-instance ID used to count return visits, and an approximate region derived from the network connection. If you chose basic counts in an earlier version, no app-instance ID is stored until you turn statistics off and on again. Our events do not contain photos, project contents, file names or paths, EXIF, recognized text, precise location, prices, receipts or payment details. Advertising storage, advertising user data and ad personalization are always off.</p>
+    <p>To decide the default, the app reads the SIM and network country, whether the phone is registered on a mobile network, the time zone and the language region on your device. fromo does not send these values.</p>
+    <p>Version 1.2.0 and earlier: basic counts are on by default without a stored app-instance ID, unless you opted in to linked measurement earlier.</p>
+
+    <h3>On-device photo tools (Google ML Kit)</h3>
+    <p>fromo uses Google ML Kit to separate the person from the background, find the face and read text. Your photo is processed on your device and is not sent to Google. ML Kit sends Google device and app information, device or per-installation identifiers, and performance and usage data for diagnostics and usage analytics. This is separate from the statistics setting. The text recognition model may be downloaded through Google Play services on first use.</p>
 
     <h3>Children</h3>
     <p>fromo is not directed to children under 13 and does not knowingly collect personal information from children.</p>
@@ -107,8 +112,13 @@
     <p>fromo는 사진, 생체 정보, 프로젝트 내용, 연락처, 정확한 위치, 마이크 오디오, 광고 식별자를 수집하거나 전송하지 않습니다.</p>
     <p>fromo는 결제 정보, 영수증, 가격, 계정 데이터를 저장하거나 전송하지 않습니다. fromo Pro 구매는 Google Play가 처리합니다.</p>
     <h3>사용 통계</h3>
-    <p>Android 릴리스 빌드에서는 Google Analytics for Firebase로 기본 기능 사용 횟수를 기본 수집합니다. 정해진 앱 동작과 작업 결과(예: 규격 선택, 사진 가져오기, 배경 적용, 저장·인쇄·공유 결과, 내보내기 결과, 일괄 변환 결과, 고정된 출처 값이 포함된 Pro 화면 조회, 시작·완료·복원·취소·실패 같은 구매 이벤트), 기본 앱·기기 정보, 네트워크 요청에서 파생될 수 있는 대략적 지역을 포함합니다. 이는 앱 개선에 사용합니다. 사진, 프로젝트 내용, 파일 이름·경로, EXIF, OCR 텍스트, 정확한 위치, 원본 오류 메시지, 가격, 상품명, 영수증, 계정 데이터, 결제 데이터는 보내지 않습니다.</p>
-    <p>기본 통계는 분석 식별자 저장을 거부합니다. 이전 버전에서 직접 사용 분석을 켰고 이후 선택이 없다면 통계를 끌 때까지 앱 인스턴스 식별자로 재방문을 측정하며, 이후 다시 켜면 기본 통계만 시작합니다. 이전에 꺼 둔 선택은 유지됩니다. 광고 저장, 광고 사용자 데이터, 광고 개인화는 항상 거부되며 광고 식별자는 수집하지 않습니다. 설정에서 언제든 통계를 끌 수 있습니다.</p>
+    <p>1.2.2 버전부터 앱 개선을 위해 Google Analytics for Firebase로 기능 사용과 결과를 집계합니다. 사전 동의가 필요한 지역(유럽경제지역, 영국, 스위스 포함)이거나 앱이 지역을 확인할 수 없으면 설정에서 직접 켤 때까지 통계는 꺼져 있습니다. 그 밖의 지역에서는 기본으로 켜져 있습니다. 설정에서 언제든 바꿀 수 있으며, 이전에 거절한 선택은 유지됩니다.</p>
+    <p>통계가 켜져 있으면 Google은 정해진 앱 동작과 결과(규격 선택, 사진 가져오기, 저장·인쇄·공유·내보내기 결과, Pro 화면 조회, 구매 시작·완료·복원·취소·실패 여부 등), 앱 실행과 세션, 앱·기기 정보, 재방문 집계에 쓰는 앱 설치별 임의 번호, 네트워크 연결로 추정한 대략적인 지역을 받습니다. 이전 버전에서 기본 횟수만 선택했다면 통계를 껐다가 다시 켤 때까지 앱 설치별 번호를 저장하지 않습니다. fromo가 보내는 이벤트에는 사진, 프로젝트 내용, 파일 이름·경로, EXIF, 인식한 글자, 정확한 위치, 가격, 영수증, 결제 정보가 들어가지 않습니다. 광고 저장, 광고 사용자 데이터, 광고 개인화는 항상 꺼져 있습니다.</p>
+    <p>기본값을 정하기 위해 기기에서 SIM·네트워크 국가, 이동통신망 등록 여부, 시간대, 언어 지역을 읽습니다. fromo는 이 값을 전송하지 않습니다.</p>
+    <p>1.2.0 이하 버전에서는 기본 횟수 집계가 켜져 있으며, 이전에 재방문 집계를 직접 허용한 경우가 아니면 앱 설치별 번호를 저장하지 않습니다.</p>
+
+    <h3>기기 내 사진 도구(Google ML Kit)</h3>
+    <p>fromo는 인물과 배경을 나누고 얼굴을 찾고 글자를 읽는 데 Google ML Kit를 사용합니다. 사진은 기기에서 처리하며 Google로 보내지 않습니다. ML Kit는 진단과 사용 분석을 위해 기기·앱 정보, 기기 또는 설치별 식별자, 성능·사용 데이터를 Google에 보냅니다. 이는 통계 설정과 별개입니다. 글자 인식 모델은 처음 사용할 때 Google Play 서비스를 통해 내려받을 수 있습니다.</p>
 
     <h3>아동</h3>
     <p>fromo는 만 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 고의로 수집하지 않습니다.</p>
