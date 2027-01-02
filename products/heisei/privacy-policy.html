@@ -21,16 +21,19 @@
     <p>Ordinary camera captures, local effects, the Heisei Roll, and MY CCD
     are processed and stored on your device. Camera permission is used to take
     photos. Exported and shared copies are controlled by their destinations.</p>
-    <p>Optional AI Flash and film photo edits require an internet connection
-    and your explicit consent. The selected image is uploaded through our
+    <p>Optional AI Flash and film photo edits require an internet connection.
+    They start only when you choose a photo and press Create, which you can
+    cancel right after. The selected image is then uploaded through our
     authenticated Firebase/Google Cloud service and sent to OpenAI to produce
     the requested edit. We remove embedded image metadata before processing.
     AI results are stored privately and retrieved through authenticated requests;
     they are not published as a public gallery.</p>
     <p>If you use Remove Object or Background Blur, the photo and the point you
-    tapped are also sent to Meta (SAM 3.1) to find the object you tapped.
+    tapped are also sent to Meta (SAM 3.1) to find the object you tapped. This
+    happens when you tap, so that you can see the selection before you create.
     Background Blur does not send the photo to OpenAI.</p>
-    <p>Uploaded inputs are removed after processing. Result access expires
+    <p>Uploaded inputs are removed after processing, and a shown selection
+    after about an hour. Result access expires
     after seven days; storage lifecycle cleanup is configured after eight days
     as a fallback and physical deletion may take additional processing time.
     OpenAI's and, for the two tools above, Meta's own service retention terms
